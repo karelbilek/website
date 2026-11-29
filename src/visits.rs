@@ -11,6 +11,10 @@ impl Visits {
         } else {
             "data/data.db"
         };
+        Self::open_path(path)
+    }
+
+    fn open_path(path: &str) -> rusqlite::Result<Self> {
         let db = Connection::open(path)?;
         db.execute_batch(
             "CREATE TABLE IF NOT EXISTS visits (url STRING NOT NULL, gemini INTEGER, time INTEGER);
@@ -29,16 +33,47 @@ impl Visits {
         }
     }
 
-    /// Last 50 visits, one per line.
-    pub fn latest_text(&self) -> rusqlite::Result<String> {
+    /// Last 50 visits, one per line, skipping urls containing any of `exclude`.
+    pub fn latest_text(&self, exclude: &[String]) -> rusqlite::Result<String> {
+        // substrings are bound as parameters, never spliced into SQL
+        let mut sql = String::from("SELECT datetime(time, 'unixepoch'), url, gemini FROM visits");
+        let patterns: Vec<String> = exclude
+            .iter()
+            .map(|e| e.replace('\\', "\\\\").replace('%', "\\%").replace('_', "\\_"))
+            .map(|e| format!("%{e}%"))
+            .collect();
+        for i in 1..=patterns.len() {
+            sql += if i == 1 { " WHERE " } else { " AND " };
+            sql += &format!("url NOT LIKE ?{i} ESCAPE '\\'");
+        }
+        sql += " ORDER BY time DESC LIMIT 50";
+
         let db = self.0.lock().unwrap();
-        let mut stmt = db.prepare(
-            "SELECT datetime(time, 'unixepoch'), url, gemini FROM visits ORDER BY time DESC LIMIT 50",
-        )?;
-        let rows = stmt.query_map([], |r| {
+        let mut stmt = db.prepare(&sql)?;
+        let rows = stmt.query_map(rusqlite::params_from_iter(&patterns), |r| {
             let proto = if r.get::<_, i32>(2)? == 1 { "gemini" } else { "http" };
             Ok(format!("{} {} {}\n", r.get::<_, String>(0)?, r.get::<_, String>(1)?, proto))
         })?;
         rows.collect()
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn exclude_filters_substrings() {
+        let v = Visits::open_path(":memory:").unwrap();
+        v.mark("/index.php", false);
+        v.mark("/img/x_y.png", true);
+        v.mark("/post", false);
+        let all = v.latest_text(&[]).unwrap();
+        assert_eq!(all.lines().count(), 3);
+        let out = v.latest_text(&["php".into(), "_y".into()]).unwrap();
+        assert_eq!(out.lines().count(), 1);
+        assert!(out.contains("/post http"));
+        // LIKE wildcards in input are literal
+        assert_eq!(v.latest_text(&["%".into()]).unwrap().lines().count(), 3);
     }
 }

@@ -72,7 +72,14 @@ async fn page(State(visits): State<Arc<Visits>>, uri: Uri) -> Response {
         return (StatusCode::NOT_FOUND, "404 Not found").into_response();
     }
     if path == "/visits.txt" {
-        return match visits.latest_text() {
+        // ?exclude=php,img drops visits whose url contains any of those
+        let exclude: Vec<String> = url::form_urlencoded::parse(uri.query().unwrap_or("").as_bytes())
+            .filter(|(k, _)| k == "exclude")
+            .flat_map(|(_, v)| v.split(',').map(str::to_owned).collect::<Vec<_>>())
+            .filter(|s| !s.is_empty())
+            .take(20)
+            .collect();
+        return match visits.latest_text(&exclude) {
             Ok(t) => t.into_response(),
             Err(e) => {
                 tracing::error!("cannot get visits: {e}");
