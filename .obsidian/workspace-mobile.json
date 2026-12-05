@@ -25,10 +25,10 @@
             "state": {
               "type": "gemtext",
               "state": {
-                "file": "public/2026-11-27-restart.gmi"
+                "file": "public/2026-12-05-backed-by-math.gmi"
               },
               "icon": "lucide-file",
-              "title": "2026-11-27-restart"
+              "title": "2026-12-05-backed-by-math"
             }
           }
         ],
@@ -187,8 +187,8 @@
   },
   "active": "97f6fcc8bdf51aa7",
   "lastOpenFiles": [
-    "Untitled.md",
     "public/2026-11-27-restart.gmi",
+    "Untitled.md",
     "public/2026-12-05-backed-by-math.gmi",
     "public/foo.gmi.md",
     "public/Untitled.base",

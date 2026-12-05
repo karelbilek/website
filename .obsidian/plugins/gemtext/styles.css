@@ -1,4 +1,4 @@
-.gmi-view { padding: 0; display: flex; flex-direction: column; }
+.workspace-leaf-content[data-type='gemtext'] .view-content { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
 /* .gmi-editor { display: none; } */
 .gmi-editor { display: flex; flex-direction: column; flex: 1; min-height: 0; }
 .gmi-editor .cm-scroller { padding: var(--file-margins); }
