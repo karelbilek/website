@@ -11,14 +11,12 @@
             "id": "1d901cd75a79c20f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "gemtext",
               "state": {
-                "file": "public/foo.gmi.md",
-                "mode": "source",
-                "source": false
+                "file": "public/2026-11-27-restart 1.gmi"
               },
               "icon": "lucide-file",
-              "title": "foo.gmi"
+              "title": "2026-11-27-restart 1"
             }
           }
         ]
@@ -176,8 +174,10 @@
   },
   "active": "1d901cd75a79c20f",
   "lastOpenFiles": [
-    "public/Untitled.base",
+    "public/2026-11-27-restart.gmi",
+    "public/2026-11-27-restart 1.gmi",
     "public/foo.gmi.md",
+    "public/Untitled.base",
     "Untitled.md",
     "ggg.md",
     "static/text-to-color.html",
@@ -189,7 +189,6 @@
     "static/svelte-repro/app/immutable/nodes/2.BoD8cp_O.js",
     "static/svelte-repro/app/immutable/nodes/1.fKswMfLc.js",
     "static/svelte-repro/app/immutable/nodes/0.DK4OpxF0.js",
-    "static/svelte-repro/app/immutable/nodes",
     "static/cathpost.webp",
     "static/cat.avif",
     "public/piratebay/seeders_log.png",
