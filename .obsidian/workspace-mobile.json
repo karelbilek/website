@@ -11,10 +11,14 @@
             "id": "1d901cd75a79c20f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "public/foo.gmi.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "foo.gmi"
             }
           }
         ]
@@ -172,6 +176,8 @@
   },
   "active": "1d901cd75a79c20f",
   "lastOpenFiles": [
+    "public/Untitled.base",
+    "public/foo.gmi.md",
     "Untitled.md",
     "ggg.md",
     "static/text-to-color.html",
@@ -184,7 +190,6 @@
     "static/svelte-repro/app/immutable/nodes/1.fKswMfLc.js",
     "static/svelte-repro/app/immutable/nodes/0.DK4OpxF0.js",
     "static/svelte-repro/app/immutable/nodes",
-    "static/svelte-repro/app/immutable/entry/start.DSEEgsMJ.js",
     "static/cathpost.webp",
     "static/cat.avif",
     "public/piratebay/seeders_log.png",

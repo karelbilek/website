@@ -1,5 +1,7 @@
 {
   "version": 1,
   "favorites": [],
-  "history": []
+  "history": [
+    "public/foo.gmi.md"
+  ]
 }
