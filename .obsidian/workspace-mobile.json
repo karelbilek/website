@@ -23,14 +23,12 @@
             "id": "97f6fcc8bdf51aa7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "gemtext",
               "state": {
-                "file": "Untitled.md",
-                "mode": "source",
-                "source": false
+                "file": "public/2026-11-27-restart.gmi"
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "2026-11-27-restart"
             }
           }
         ],
@@ -189,8 +187,8 @@
   },
   "active": "97f6fcc8bdf51aa7",
   "lastOpenFiles": [
-    "public/2026-11-27-restart.gmi",
     "Untitled.md",
+    "public/2026-11-27-restart.gmi",
     "public/2026-12-05-backed-by-math.gmi",
     "public/foo.gmi.md",
     "public/Untitled.base",
