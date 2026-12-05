@@ -4,9 +4,13 @@
 
 Bitcoin is in a bit of a pickle.
 
-Bitcoin enthusiasts like to point out, how bitcoin is not backes by state, by those evil state tax-collectors that don't let good hard-working men sleep. No, bitcoin is now something new. Bitcoin is a new currency, backed by math.
+Bitcoin enthusiasts like to point out, how bitcoin is not backes by state, by those evil state tax-collectors that don't let good hard-working men sleep. No, bitcoin is now something new. Bitcoin is a new currency, backed by math. And ONLY math.
 
-Of course this is nonsense.
+Of course this is partly nonsense. Bitcoin is as much of a social experiment as it is a math experiment. Bitcoin main value is in the protection against double-spend; but that only works if it has miner, and miners mine only if it has a value in the first place; so its value is sort of self-referential.
+
+As a trivial example, there is something called "bitcoin testnet", that has exactly the same math properties as Bitcoin - it is quite literally the same code - but it's worth nothing, because socially, everyone *knows* it's used just for testing. So it has no value, so it has no miners, so it has no security, so it has no value.
+
+As a less trivial example, there are thousands of bitcoin copies, that are all "bitcoin but with something". The very first bitcoin fork (or maybe second, after Namecoin? eh) was Litecoin. Its main proposition was... uhh a different hash function somewhere? I think? Their main 
 
 
 I used to be a cryptocurrency fan.
