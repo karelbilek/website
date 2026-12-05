@@ -16,9 +16,13 @@ As a less trivial example, there are thousands of bitcoin copies, that are all "
 
 But even with all that, you have to admit the math kind of works, in "come and taje it!" way. Yes the value itself is derived from basically pretending that THIS chain is The Good Chain, and others are The Bad Chains. But even then, it was always easy to argue that, given secure practices and careful private key handling, your cryptocurrency will not disappear, ever. Sure, it might lose value, but it will be *yours*. Carve the private keys on a steel plate, bury in in your garden, and they will *be there* when someone digs it again, loads it on a different computer, and nobody can take that away from you. Like gold, but also, more convenient toove around than those stupid bars that you can't get over borders easily.
 
-Except nodoy reallt
+Except nodoy really thought what to do, when the math stops working.
 
+The math stopped working.
 
+=> https://www.anthropic.com/news/joint-statement-cryptography
+
+Now the problem is, bitcoin
 
 
 I used to be a cryptocurrency fan.
