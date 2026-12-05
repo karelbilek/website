@@ -14,7 +14,11 @@ As a trivial example, there is something called "bitcoin testnet", that has exac
 
 As a less trivial example, there are thousands of bitcoin copies, that are all "bitcoin but with something". The very first bitcoin fork (or maybe second, after Namecoin? eh) was Litecoin. Its main proposition was... uhh a different hash function somewhere? I think? They used to say " litecoin is silver to bitcoin's gold", and it didn't made sense then, and it doesn't make sense now. It literally has the same properties, except having less value, so less mining power,, ... you have the grift
 
-But even with all that, you have to admit the math kind of works. Yes the value itself is derived from basically pretending that THIS chain is The Good Chain, and others are The Bad Chains. But even then, it was always hard to argue that, given secure practices and 
+But even with all that, you have to admit the math kind of works, in "come and taje it!" way. Yes the value itself is derived from basically pretending that THIS chain is The Good Chain, and others are The Bad Chains. But even then, it was always easy to argue that, given secure practices and careful private key handling, your cryptocurrency will not disappear, ever. Sure, it might lose value, but it will be *yours*. Carve the private keys on a steel plate, bury in in your garden, and they will *be there* when someone digs it again, loads it on a different computer, and nobody can take that away from you. Like gold, but also, more convenient toove around than those stupid bars that you can't get over borders easily.
+
+Except nodoy reallt
+
+
 
 
 I used to be a cryptocurrency fan.
