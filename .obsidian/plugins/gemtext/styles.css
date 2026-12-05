@@ -1,0 +1,9 @@
+.gmi-view { padding: 0; display: flex; flex-direction: column; }
+/* .gmi-editor { display: none; } */
+.gmi-editor { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+.gmi-editor .cm-scroller { padding: var(--file-margins); }
+.gmi-preview { display: none; }
+.gmi-previewing .gmi-editor { display: none; }
+.gmi-previewing .gmi-preview { display: block; }
+.gmi-editor .HyperMD-quote { border-inline-start: var(--blockquote-border-thickness) solid var(--blockquote-border-color); padding-inline-start: var(--size-4-4); }
+.gmi-editor .cm-content { margin: 0 auto; }

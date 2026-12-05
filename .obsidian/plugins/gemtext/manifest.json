@@ -1,0 +1,10 @@
+{
+  "id": "gemtext",
+  "name": "Gemtext",
+  "version": "0.1.1",
+  "minAppVersion": "1.5.7",
+  "description": "Edit and preview Gemini protocol gemtext (.gmi) files.",
+  "author": "Karel Bilek",
+  "isDesktopOnly": false,
+  "authorUrl": "https://github.com/karelbilek"
+}

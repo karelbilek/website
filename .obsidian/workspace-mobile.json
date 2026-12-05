@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ggg.md",
+                "file": "Untitled.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ggg"
+              "title": "Untitled"
             }
           }
         ]
@@ -176,6 +176,8 @@
   },
   "active": "1d901cd75a79c20f",
   "lastOpenFiles": [
+    "ggg.md",
+    "Untitled.md",
     "static/text-to-color.html",
     "static/text-to-color-so.html",
     "static/svelte-repro/submit.html",
@@ -187,7 +189,6 @@
     "static/svelte-repro/app/immutable/nodes/0.DK4OpxF0.js",
     "static/svelte-repro/app/immutable/nodes",
     "static/svelte-repro/app/immutable/entry/start.DSEEgsMJ.js",
-    "static/svelte-repro/app/immutable/entry/app.BPIsRPcj.js",
     "static/cathpost.webp",
     "static/cat.avif",
     "public/piratebay/seeders_log.png",
@@ -198,7 +199,6 @@
     "public/btcinputs/types.png",
     "public/btcinputs/sh_time.png",
     "chronocomics/README.md",
-    "README.md",
-    "ggg.md"
+    "README.md"
   ]
 }
